@@ -1,0 +1,6 @@
+@echo off
+echo Installing required python libraries...
+pip install -r requirements.txt
+echo Starting Audio to Image Converter...
+python main.py
+pause
